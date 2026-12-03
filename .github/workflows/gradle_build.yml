@@ -8,9 +8,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout project sources
-      uses: actions/checkout@v3
+      uses: actions/checkout@v3.7.0
     - name: Setup Gradle
-      uses: gradle/gradle-build-action@v2
+      uses: gradle/gradle-build-action@v2.12.0
     - name: Run build with Gradle Wrapper
       run: ./gradlew build
 
@@ -19,9 +19,9 @@ jobs:
     if: ${{ github.repository == 'cashapp/trifle' && github.ref == 'refs/heads/main' }}
     steps:
     - name: Checkout project sources
-      uses: actions/checkout@v3
+      uses: actions/checkout@v3.7.0
     - name: Setup Gradle
-      uses: gradle/gradle-build-action@v2
+      uses: gradle/gradle-build-action@v2.12.0
     - name: Run build with Gradle Wrapper
       run: ./gradlew publishMavenPublicationToMavenCentralRepository
       env:
